@@ -12,6 +12,7 @@
     onActivation.cleanup = "uninstall";
     casks = [
       "ghostty"
+      "proton-mail-bridge"
       "tailscale-app"
     ];
     # Cleanup removes App Store apps not listed here

@@ -54,7 +54,5 @@
 
   home-manager.users.kevin = ./home.nix;
 
-  # Fresh 26.05 install — stateVersion marks first install of THIS
-  # machine and should not be carried over from lab.
-  system.stateVersion = "26.05";
+  system.stateVersion = "26.11";
 }

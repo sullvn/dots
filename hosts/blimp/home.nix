@@ -14,6 +14,5 @@
     };
   };
 
-  # Fresh home on a fresh 26.05 machine.
-  home.stateVersion = "26.05";
+  home.stateVersion = "26.11";
 }

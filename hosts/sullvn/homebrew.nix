@@ -11,7 +11,9 @@
     enable = true;
     onActivation.cleanup = "uninstall";
     casks = [
+      "firefox@developer-edition"
       "ghostty"
+      "google-chrome"
       "proton-mail-bridge"
       "tailscale-app"
     ];

@@ -14,6 +14,7 @@
       "firefox@developer-edition"
       "ghostty"
       "google-chrome"
+      "nvidia-geforce-now"
       "proton-mail-bridge"
       "tailscale-app"
     ];

@@ -21,6 +21,7 @@
     # Cleanup removes App Store apps not listed here
     masApps = {
       Bitwarden = 1352778147;
+      "Draw Things" = 6444050820;
       Pages = 361309726;
       "Wipr 2" = 1662217862;
     };

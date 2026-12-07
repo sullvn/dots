@@ -10,6 +10,13 @@
   homebrew = {
     enable = true;
     onActivation.cleanup = "uninstall";
+    taps = [
+      {
+        name = "jundot/omlx";
+        clone_target = "https://github.com/jundot/omlx";
+      }
+    ];
+    brews = [ "jundot/omlx/omlx" ];
     casks = [
       "firefox@developer-edition"
       "ghostty"

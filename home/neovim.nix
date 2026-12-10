@@ -45,7 +45,7 @@
     '';
 
     diagnostic.settings = {
-      virtual_lines = true;
+      virtual_lines.current_line = true;
       signs.text = {
         "__rawKey__vim.diagnostic.severity.ERROR" = "▎";
         "__rawKey__vim.diagnostic.severity.WARN" = "▎";

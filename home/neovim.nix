@@ -18,6 +18,7 @@
       vim.opt.foldlevel = 99;
       vim.opt.showmatch = true;
       vim.opt.ignorecase = true;
+      vim.opt.smartcase = true;
       vim.opt.hlsearch = true;
       vim.opt.incsearch = true;
       vim.opt.tabstop = 2;
@@ -33,6 +34,7 @@
       vim.opt.cursorline = true;
       vim.opt.ttyfast = true;
 
+      vim.opt.list = true;
       vim.opt.listchars = {
         tab = '» ',
         extends = '›',
@@ -42,12 +44,23 @@
       };
     '';
 
+    diagnostic.settings = {
+      virtual_lines = true;
+      signs.text = {
+        "__rawKey__vim.diagnostic.severity.ERROR" = "▎";
+        "__rawKey__vim.diagnostic.severity.WARN" = "▎";
+        "__rawKey__vim.diagnostic.severity.INFO" = "▎";
+        "__rawKey__vim.diagnostic.severity.HINT" = "▎";
+      };
+    };
+
     plugins.lsp = {
       enable = true;
       inlayHints = true;
 
       servers = {
         astro.enable = true;
+        nixd.enable = true;
         ts_ls.enable = true;
         rust_analyzer = {
           enable = true;
@@ -71,6 +84,12 @@
       settings.sources = [
         { name = "nvim_lsp"; }
       ];
+      settings.mapping.__raw = ''
+        cmp.mapping.preset.insert({
+          ['<C-Space>'] = cmp.mapping.complete(),
+          ['<CR>'] = cmp.mapping.confirm({ select = false }),
+        })
+      '';
     };
 
     plugins.treesitter = {

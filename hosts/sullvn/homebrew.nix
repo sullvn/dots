@@ -40,6 +40,7 @@
       "google-chrome"
       "nvidia-geforce-now"
       "proton-mail-bridge"
+      "protonvpn"
       "tailscale-app"
     ];
     # Cleanup removes App Store apps not listed here

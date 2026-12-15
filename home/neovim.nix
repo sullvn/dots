@@ -10,6 +10,14 @@
 
     colorschemes.nightfox = {
       enable = true;
+
+      # When building this plugin, Nix checks that each of its Lua files loads
+      # in Neovim without errors. The file below fails that check on Neovim
+      # 0.13, so leave it out. It's still installed, but the plugin only loads
+      # it when running in Vim, not Neovim.
+      package = pkgs.vimPlugins.nightfox-nvim.overrideAttrs {
+        nvimSkipModules = [ "nightfox.lib.vim.init" ];
+      };
       flavor = "nordfox";
       settings.options.transparent = true;
     };

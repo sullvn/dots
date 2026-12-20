@@ -32,18 +32,6 @@
     enable = true;
     onActivation.cleanup = "uninstall";
     onActivation.upgrade = true;
-    taps = [
-      {
-        name = "jundot/omlx";
-        clone_target = "https://github.com/jundot/omlx";
-      }
-    ];
-    brews = [
-      {
-        name = "jundot/omlx/omlx";
-        args = [ "with-custom-kernel" ];
-      }
-    ];
     casks = [
       "firefox@developer-edition"
       "ghostty"

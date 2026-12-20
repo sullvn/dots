@@ -32,6 +32,8 @@
     enable = true;
     onActivation.cleanup = "uninstall";
     onActivation.upgrade = true;
+    taps = [ "incoai/tap" ];
+    brews = [ "incoai/tap/splash" ];
     casks = [
       "firefox@developer-edition"
       "ghostty"

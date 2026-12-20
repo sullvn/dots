@@ -21,6 +21,9 @@
       # xterm* matches Ghostty's xterm-ghostty
       set -s extended-keys on
       set -as terminal-features 'xterm*:extkeys'
+
+      # Pi reads modified keys most reliably in CSI-u format
+      set -s extended-keys-format csi-u
     '';
   };
 }

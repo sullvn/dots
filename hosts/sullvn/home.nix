@@ -1,4 +1,4 @@
-{ inputs, pkgs, ... }:
+{ inputs, ... }:
 {
   imports = [
     inputs.nixvim.homeModules.nixvim
@@ -6,8 +6,6 @@
     ./aerospace.nix
     ./ghostty.nix
   ];
-
-  home.packages = [ pkgs.mosh ];
 
   programs.gh = {
     enable = true;

@@ -2,11 +2,8 @@
   programs.git = {
     enable = true;
 
-    lfs = {
-      enable = true;
-    };
+    lfs.enable = true;
 
-    # userName/userEmail/extraConfig merged into `settings` (HM 26.05)
     settings = {
       user.name = "Kevin Sullivan";
       user.email = "kevin@sull.vn";
@@ -14,7 +11,6 @@
     };
   };
 
-  # delta is its own module now (was programs.git.delta)
   programs.delta = {
     enable = true;
     enableGitIntegration = true;

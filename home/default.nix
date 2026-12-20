@@ -1,5 +1,6 @@
 {
   imports = [
+    ./agents.nix
     ./cli.nix
     ./fish.nix
     ./git.nix

@@ -69,7 +69,10 @@
       servers = {
         astro.enable = true;
         nixd.enable = true;
-        ts_ls.enable = true;
+        tsc = {
+          enable = true;
+          extraOptions.init_options.runExternalCode = true;
+        };
         rust_analyzer = {
           enable = true;
           package = null;

@@ -69,7 +69,14 @@
 
         servers = {
           astro.enable = true;
-          nixd.enable = true;
+          nixd = {
+            enable = true;
+
+            # nixd 2.9.4 doesn't compile with LLVM 22 or later. Remove this once
+            # nixpkgs has a release with the fix:
+            # https://github.com/nix-community/nixd/pull/949
+            package = pkgs.nixd.override { llvmPackages = pkgs.llvmPackages_21; };
+          };
           tsc = {
             enable = true;
             extraOptions.init_options.runExternalCode = true;
